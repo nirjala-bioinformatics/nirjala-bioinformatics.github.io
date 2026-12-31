@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Breast Cancer RNA-seq Analysis | Nirjala Kumari</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263449;
+    line-height: 1.7;
+}
+
+header {
+    background: #10213b;
+    color: white;
+    padding: 22px 8%;
+}
+
+header h2 {
+    color: white;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: #dce8f5;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    background: #10213b;
+    color: white;
+    padding: 65px 8%;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    color: #dce8f5;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+h2 {
+    color: #10213b;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+h3 {
+    color: #087f8c;
+    margin: 18px 0 8px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e5f3f4;
+    color: #087f8c;
+    padding: 5px 11px;
+    border-radius: 20px;
+    margin: 4px;
+    font-size: 13px;
+}
+
+.workflow {
+    background: #edf3f8;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+    font-weight: bold;
+    color: #10213b;
+}
+
+.note {
+    border-left: 4px solid #087f8c;
+    padding: 12px 16px;
+    background: #f0f8f8;
+    margin-top: 15px;
+}
+
+.button {
+    display: inline-block;
+    background: #087f8c;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #10213b;
+    color: white;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 10px 5px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Nirjala Kumari</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Breast Cancer RNA-seq Analysis</h1>
+    <p>
+        Gene expression analysis of public breast cancer RNA-seq data
+        using R, DESeq2 and statistical visualization techniques.
+    </p>
+</div>
+
+<main class="container">
+
+<section>
+    <h2>1. Project Overview</h2>
+    <p>
+        This project focuses on the analysis of publicly available
+        breast cancer gene expression data using R. The workflow includes
+        count data processing, sample selection, exploratory data analysis,
+        differential gene expression analysis and visualization.
+    </p>
+
+    <div class="note">
+        <strong>Objective:</strong> To explore gene expression differences
+        between Endothelial Normal (EN), normal and cancer sample groups
+        using a paired analysis design.
+    </div>
+</section>
+
+<section>
+    <h2>2. Dataset Information</h2>
+
+    <ul>
+        <li><strong>Dataset:</strong> GSE47462</li>
+        <li><strong>Repository:</strong> NCBI Gene Expression Omnibus (GEO)</li>
+        <li><strong>Data type:</strong> Gene expression count data</li>
+        <li><strong>Original dataset:</strong> 72 samples</li>
+        <li><strong>Selected samples:</strong> 48</li>
+        <li><strong>Reference:</strong> Publicly available GEO dataset</li>
+    </ul>
+
+    <h3>Selected Sample Groups</h3>
+    <ul>
+        <li>Cancer: 16 samples</li>
+        <li>EN: 16 samples</li>
+        <li>Normal: 16 samples</li>
+    </ul>
+
+    <a class="button"
+       href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE47462"
+       target="_blank" rel="noopener">
+       View GEO Dataset
+    </a>
+</section>
+
+<section>
+    <h2>3. Tools and Technologies</h2>
+
+    <h3>Programming</h3>
+    <span class="tag">R</span>
+
+    <h3>RNA-seq Analysis</h3>
+    <span class="tag">DESeq2</span>
+    <span class="tag">Differential Expression</span>
+    <span class="tag">Variance Stabilizing Transformation</span>
+
+    <h3>Visualization</h3>
+    <span class="tag">PCA</span>
+    <span class="tag">Heatmaps</span>
+    <span class="tag">Gene Expression Plots</span>
+</section>
+
+<section>
+    <h2>4. Analysis Workflow</h2>
+
+    <div class="workflow">
+        Public RNA-seq Count Data<br><br>
+        ↓<br>
+        Data Import and Inspection<br><br>
+        ↓<br>
+        Sample Selection and Grouping<br><br>
+        ↓<br>
+        Count Matrix Preparation<br><br>
+        ↓<br>
+        DESeq2 Dataset Construction<br><br>
+        ↓<br>
+        Exploratory Analysis and PCA<br><br>
+        ↓<br>
+        Differential Gene Expression Analysis<br><br>
+        ↓<br>
+        Results Extraction and Visualization
+    </div>
+</section>
+
+<section>
+    <h2>5. Sample Selection and Experimental Design</h2>
+
+    <p>
+        A selected dataset containing 48 samples was used for the
+        paired analysis.
+    </p>
+
+    <ul>
+        <li>16 Cancer samples</li>
+        <li>16 EN samples</li>
+        <li>16 Normal samples</li>
+    </ul>
+
+    <h3>DESeq2 Design Formula</h3>
+
+    <div class="workflow">
+        ~ Patient + Diagnosis
+    </div>
+
+    <p>
+        Normal was used as the reference level for diagnosis.
+        Patient was included in the model to account for patient-related
+        variation in the paired design.
+    </p>
+</section>
+
+<section>
+    <h2>6. Differential Gene Expression Results</h2>
+
+    <p>
+        Differential gene expression analysis was performed using
+        DESeq2. The EN versus Normal comparison was evaluated using
+        an adjusted p-value threshold of 0.1.
+    </p>
+
+    <ul>
+        <li><strong>Upregulated genes:</strong> 547</li>
+        <li><strong>Downregulated genes:</strong> 639</li>
+        <li><strong>Total significant genes:</strong> 1,186</li>
+        <li><strong>Adjusted p-value threshold:</strong> padj &lt; 0.1</li>
+    </ul>
+
+    <div class="note">
+        These counts refer specifically to the EN versus Normal
+        comparison and the stated adjusted p-value threshold.
+    </div>
+</section>
+
+<section>
+    <h2>7. Principal Component Analysis (PCA)</h2>
+
+    <p>
+        PCA was performed on variance-stabilized expression data
+        to explore sample-level variation and relationships between
+        the diagnosis groups.
+    </p>
+
+    <ul>
+        <li><strong>PC1:</strong> 22% variance explained</li>
+        <li><strong>PC2:</strong> 19% variance explained</li>
+        <li><strong>Transformation:</strong> Variance Stabilizing Transformation (VST)</li>
+    </ul>
+
+    <div class="note">
+        PCA provides an overview of sample-level variation.
+        It does not independently establish biological causation
+        or clinical significance.
+    </div>
+</section>
+
+<section>
+    <h2>8. Key Learning Outcomes</h2>
+
+    <ul>
+        <li>Working with public gene expression datasets.</li>
+        <li>Importing and preparing RNA-seq count matrices in R.</li>
+        <li>Understanding sample selection and metadata preparation.</li>
+        <li>Applying DESeq2 for differential gene expression analysis.</li>
+        <li>Understanding paired experimental designs.</li>
+        <li>Performing PCA using transformed expression data.</li>
+        <li>Interpreting adjusted p-values and expression changes.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>9. Project Repository</h2>
+
+    <p>
+        Explore my bioinformatics learning and project work on GitHub.
+        An individual repository link for this project can be added
+        after it is verified.
+    </p>
+
+    <a class="button"
+       href="https://github.com/nirjala-bioinformatics"
+       target="_blank" rel="noopener">
+       Visit GitHub Profile
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Nirjala Kumari | Bioinformatics Portfolio</p>
+</footer>
+
+</body>
+</html>

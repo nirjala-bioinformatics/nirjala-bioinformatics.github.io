@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="44-Gene Targeted Panel Bioinformatics Analysis by Nirjala Kumari.">
+  <title>44-Gene Panel Analysis | Nirjala Kumari</title>
+
+  <style>
+    :root {
+      --navy: #10213b;
+      --teal: #087f8c;
+      --light: #f4f7fb;
+      --white: #ffffff;
+      --text: #263449;
+      --muted: #64748b;
+      --border: #dce5ee;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 18px 8%;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    nav h2 {
+      font-size: 21px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #61d5d1;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #10213b, #087f8c);
+      color: white;
+      padding: 75px 8%;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 750px;
+      font-size: 17px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 22px;
+    }
+
+    section {
+      background: white;
+      padding: 28px;
+      margin-bottom: 25px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    section h2 {
+      color: var(--navy);
+      margin-bottom: 15px;
+      font-size: 23px;
+    }
+
+    section h3 {
+      color: var(--teal);
+      margin: 18px 0 8px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      background: #e5f5f5;
+      color: #075b65;
+      padding: 7px 13px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .highlight {
+      background: #f0f8fa;
+      padding: 18px;
+      border-left: 4px solid var(--teal);
+      border-radius: 6px;
+      margin-top: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--teal);
+      color: white;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 6px;
+      margin-top: 15px;
+      margin-right: 8px;
+    }
+
+    .btn:hover {
+      background: #075d68;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 22px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav a {
+        margin: 0 12px 0 0;
+        display: inline-block;
+      }
+
+      .hero h1 {
+        font-size: 29px;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <h2>Nirjala Kumari</h2>
+
+      <div>
+        <a href="index.html">Home</a>
+        <a href="#overview">Overview</a>
+        <a href="#dataset">Dataset</a>
+        <a href="#tools">Tools</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#results">Results</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>44-Gene Targeted Panel Analysis</h1>
+    <p>
+      Bioinformatics analysis of publicly available targeted
+      sequencing data using a 44-gene HaloPlex panel, including
+      germline variant calling, annotation and interpretation.
+    </p>
+  </div>
+
+  <main class="container">
+
+    <!-- PROJECT OVERVIEW -->
+    <section id="overview">
+      <h2>Project Overview</h2>
+
+      <p>
+        This project involved the analysis of publicly available
+        targeted sequencing data generated using a 44-gene
+        HaloPlex panel. The objective was to explore targeted
+        sequencing data and understand the bioinformatics
+        workflow involved in germline variant identification,
+        annotation and interpretation.
+      </p>
+
+      <div class="highlight">
+        <strong>Project focus:</strong>
+        Targeted sequencing, germline variant calling,
+        variant annotation and interpretation.
+      </div>
+    </section>
+
+    <!-- DATASET -->
+    <section id="dataset">
+      <h2>Dataset Information</h2>
+
+      <ul>
+        <li><strong>BioProject:</strong> PRJNA820693</li>
+        <li><strong>Study:</strong> SRP366275</li>
+        <li><strong>Sequencing panel:</strong> CEINGE HaloPlex 44-gene panel</li>
+        <li><strong>Reference genome:</strong> GRCh38</li>
+        <li><strong>Selected samples:</strong> 5</li>
+        <li><strong>Target region size:</strong> 202,857 bases</li>
+      </ul>
+
+      <h3>Selected SRA Samples</h3>
+
+      <ul>
+        <li>SRR18502497</li>
+        <li>SRR18502498</li>
+        <li>SRR18502508</li>
+        <li>SRR18502509</li>
+        <li>SRR18502511</li>
+      </ul>
+
+      <a class="btn"
+         href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA820693"
+         target="_blank" rel="noopener noreferrer">
+        View BioProject
+      </a>
+
+      <a class="btn"
+         href="https://www.ncbi.nlm.nih.gov/sra/?term=SRP366275"
+         target="_blank" rel="noopener noreferrer">
+        View SRA Study
+      </a>
+    </section>
+
+    <!-- TOOLS -->
+    <section id="tools">
+      <h2>Tools and Technologies</h2>
+
+      <p>
+        The following tools were used in the project workflow:
+      </p>
+
+      <div class="tags">
+        <span class="tag">FastQC</span>
+        <span class="tag">fastp</span>
+        <span class="tag">MultiQC</span>
+        <span class="tag">BWA-MEM</span>
+        <span class="tag">SAMtools</span>
+        <span class="tag">GATK HaplotypeCaller</span>
+        <span class="tag">VEP</span>
+        <span class="tag">Franklin</span>
+      </div>
+    </section>
+
+    <!-- WORKFLOW -->
+    <section id="workflow">
+      <h2>Bioinformatics Workflow</h2>
+
+      <h3>1. Public Dataset Selection</h3>
+      <p>
+        Identified the publicly available targeted sequencing
+        dataset and selected five SRA samples for analysis.
+      </p>
+
+      <h3>2. Quality Control</h3>
+      <p>
+        Examined sequencing read quality using quality-control
+        tools to assess the raw sequencing data.
+      </p>
+
+      <h3>3. Read Processing</h3>
+      <p>
+        Processed sequencing reads to prepare them for
+        downstream bioinformatics analysis.
+      </p>
+
+      <h3>4. Read Alignment</h3>
+      <p>
+        Aligned sequencing reads against the GRCh38 reference
+        genome using BWA-MEM.
+      </p>
+
+      <h3>5. Germline Variant Calling – GATK HaplotypeCaller</h3>
+      <p>
+        Used GATK HaplotypeCaller for germline variant calling
+        to identify genetic variations from the aligned
+        sequencing reads.
+      </p>
+
+      <h3>6. Variant Annotation – VEP</h3>
+      <p>
+        Used Ensembl Variant Effect Predictor (VEP) to annotate
+        identified variants and obtain information about their
+        potential effects on genes and transcripts.
+      </p>
+
+      <h3>7. Variant Interpretation – Franklin</h3>
+      <p>
+        Used Franklin to explore and interpret selected genetic
+        variants, including the MUTYH c.1103G>A variant.
+      </p>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results">
+      <h2>Variant Analysis</h2>
+
+      <p>
+        One of the variants explored during this project was
+        identified in the MUTYH gene.
+      </p>
+
+      <div class="highlight">
+        <h3>MUTYH Variant</h3>
+
+        <ul>
+          <li><strong>Gene:</strong> MUTYH</li>
+          <li><strong>Variant:</strong> c.1103G>A</li>
+          <li><strong>Protein change:</strong> p.Gly368Asp</li>
+          <li><strong>rsID:</strong> rs36053993</li>
+        </ul>
+      </div>
+
+      <p>
+        The selected variant was explored using Franklin
+        to understand its available annotation and
+        interpretation information.
+      </p>
+    </section>
+
+    <!-- LEARNING OUTCOMES -->
+    <section>
+      <h2>Learning Outcomes</h2>
+
+      <ul>
+        <li>Understanding targeted sequencing data.</li>
+        <li>Working with publicly available SRA datasets.</li>
+        <li>Understanding the NGS bioinformatics workflow.</li>
+        <li>Performing germline variant calling using GATK HaplotypeCaller.</li>
+        <li>Understanding variant annotation using VEP.</li>
+        <li>Exploring variant interpretation using Franklin.</li>
+        <li>Understanding the role of reference genomes in variant analysis.</li>
+      </ul>
+    </section>
+
+    <!-- GITHUB -->
+    <section>
+      <h2>Project Repository</h2>
+
+      <p>
+        Explore my bioinformatics learning projects and
+        analysis work on GitHub.
+      </p>
+
+      <a class="btn"
+         href="https://github.com/nirjala-bioinformatics"
+         target="_blank" rel="noopener noreferrer">
+        View GitHub Profile
+      </a>
+    </section>
+
+    <!-- BACK TO HOME -->
+    <section>
+      <h2>Back to Portfolio</h2>
+
+      <p>
+        Explore more bioinformatics projects and learning
+        resources on my main website.
+      </p>
+
+      <a class="btn" href="index.html">
+        Back to Home
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Nirjala Kumari | Bioinformatics Portfolio</p>
+  </footer>
+
+</body>
+</html>
+
+

@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TNBC WES Analysis | Nirjala Kumari</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263449;
+    line-height: 1.7;
+}
+
+header {
+    background: #10213b;
+    color: white;
+    padding: 22px 8%;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: #dce8f5;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    background: #10213b;
+    color: white;
+    padding: 65px 8%;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    color: #dce8f5;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+h2 {
+    color: #10213b;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+h3 {
+    color: #087f8c;
+    margin: 18px 0 8px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e5f3f4;
+    color: #087f8c;
+    padding: 5px 11px;
+    border-radius: 20px;
+    margin: 4px;
+    font-size: 13px;
+}
+
+.workflow {
+    background: #edf3f8;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+    font-weight: bold;
+    color: #10213b;
+}
+
+.note {
+    border-left: 4px solid #087f8c;
+    padding: 12px 16px;
+    background: #f0f8f8;
+    margin-top: 15px;
+}
+
+.button {
+    display: inline-block;
+    background: #087f8c;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #10213b;
+    color: white;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 10px 5px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2 style="color:white;">Nirjala Kumari</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>TNBC Whole Exome Sequencing (WES) Analysis</h1>
+    <p>
+        A public-data bioinformatics project focused on sequencing quality
+        control, read alignment, variant calling, annotation and interpretation
+        in Triple-Negative Breast Cancer (TNBC).
+    </p>
+</div>
+
+<main class="container">
+
+<section>
+    <h2>1. Project Overview</h2>
+    <p>
+        This project explores publicly available Whole Exome Sequencing (WES)
+        data from a Triple-Negative Breast Cancer sample. The workflow covers
+        raw sequencing quality assessment, read preprocessing, alignment,
+        BAM processing, variant calling, annotation and variant review.
+    </p>
+
+    <div class="note">
+        <strong>Analysis design:</strong> Tumour-only analysis. A matched
+        normal sample was not included.
+    </div>
+</section>
+
+<section>
+    <h2>2. Dataset Information</h2>
+    <ul>
+        <li><strong>BioProject:</strong> PRJNA1422845</li>
+        <li><strong>SRA Study:</strong> SRP676624</li>
+        <li><strong>Sample:</strong> SRR37211335</li>
+        <li><strong>Sample label:</strong> WES_Tumor_01</li>
+        <li><strong>Sequencing type:</strong> Whole Exome Sequencing (WES)</li>
+        <li><strong>Reference genome:</strong> GRCh38</li>
+        <li><strong>Analysis type:</strong> Tumour-only</li>
+    </ul>
+
+    <a class="button"
+       href="https://www.ncbi.nlm.nih.gov/sra/?term=SRR37211335"
+       target="_blank" rel="noopener">
+       View SRA Dataset
+    </a>
+</section>
+
+<section>
+    <h2>3. Tools and Technologies</h2>
+
+    <h3>Quality Control</h3>
+    <span class="tag">FastQC</span>
+    <span class="tag">fastp</span>
+    <span class="tag">MultiQC</span>
+
+    <h3>Read Alignment and BAM Processing</h3>
+    <span class="tag">BWA-MEM</span>
+    <span class="tag">SAMtools</span>
+    <span class="tag">Picard</span>
+
+    <h3>Variant Analysis</h3>
+    <span class="tag">GATK</span>
+    <span class="tag">HaplotypeCaller</span>
+    <span class="tag">Mutect2</span>
+    <span class="tag">BQSR</span>
+
+    <h3>Annotation and Interpretation</h3>
+    <span class="tag">VEP</span>
+    <span class="tag">IGV</span>
+    <span class="tag">ClinVar</span>
+    <span class="tag">OncoKB</span>
+    <span class="tag">CIViC</span>
+
+    <div class="note">
+        Tools are listed from the broader learning and analysis workflow.
+        HaplotypeCaller is a germline caller, Mutect2 is a somatic caller,
+        and BQSR is a base-quality recalibration step. The project analysis
+        is tumour-only; these tools should not be interpreted as evidence
+        that both germline and somatic calls were performed.
+    </div>
+</section>
+
+<section>
+    <h2>4. Bioinformatics Workflow</h2>
+
+    <div class="workflow">
+        Raw FASTQ Files<br><br>
+        ↓<br>
+        Quality Assessment – FastQC<br><br>
+        ↓<br>
+        Read Trimming – fastp<br><br>
+        ↓<br>
+        Read Alignment – BWA-MEM<br><br>
+        ↓<br>
+        BAM Processing – SAMtools and Picard<br><br>
+        ↓<br>
+        Variant Analysis – GATK<br><br>
+        ↓<br>
+        Variant Annotation – VEP<br><br>
+        ↓<br>
+        Variant Review – IGV and Clinical Databases
+    </div>
+</section>
+
+<section>
+    <h2>5. Quality Control and Analysis Results</h2>
+
+    <ul>
+        <li><strong>Mean sequencing depth:</strong> 54.41×</li>
+        <li><strong>Coverage at 30× or above:</strong> 71.21%</li>
+        <li><strong>Duplicate reads:</strong> 6.92%</li>
+        <li><strong>Q30:</strong> 95.9%</li>
+        <li><strong>Contamination estimate:</strong> 0.0</li>
+    </ul>
+
+    <h3>Variant Summary</h3>
+    <ul>
+        <li><strong>Total PASS variants:</strong> 983</li>
+        <li><strong>SNPs:</strong> 914</li>
+        <li><strong>MNPs:</strong> 26</li>
+        <li><strong>Insertions and deletions:</strong> 43</li>
+    </ul>
+
+    <h3>VEP Annotation</h3>
+    <ul>
+        <li><strong>Annotated rows:</strong> 26,756</li>
+        <li><strong>HIGH impact annotations:</strong> 18</li>
+    </ul>
+</section>
+
+<section>
+    <h2>6. Selected Variant Findings</h2>
+
+    <h3>BRIP1</h3>
+    <ul>
+        <li><strong>Variant:</strong> c.1794+1G&gt;A</li>
+        <li><strong>Genomic position:</strong> chr17:61780839</li>
+        <li><strong>Observed VAF:</strong> 88%</li>
+        <li><strong>IGV review:</strong> 25 reads (22 alternate, 3 reference)</li>
+        <li><strong>ClinVar Variation ID:</strong> 820092</li>
+        <li><strong>ClinVar record:</strong> Pathogenic / likely pathogenic classification reported.</li>
+    </ul>
+
+    <h3>KMT2C</h3>
+    <ul>
+        <li><strong>Variant:</strong> c.2035A&gt;T</li>
+        <li><strong>Protein change:</strong> p.Arg679Ter</li>
+        <li><strong>Genomic position:</strong> chr7:152248399</li>
+        <li><strong>Observed VAF:</strong> 69.23%</li>
+    </ul>
+
+    <div class="note">
+        These are findings from a single tumour-only dataset. They should
+        not be treated as confirmed inherited variants or as independent
+        clinical diagnoses. Further validation and clinical interpretation
+        would be required.
+    </div>
+</section>
+
+<section>
+    <h2>7. Learning Outcomes</h2>
+    <ul>
+        <li>Understanding the major stages of a WES analysis workflow.</li>
+        <li>Working with public sequencing data from NCBI SRA.</li>
+        <li>Performing sequencing quality assessment and read preprocessing.</li>
+        <li>Understanding alignment and BAM processing.</li>
+        <li>Exploring variant calling and annotation concepts.</li>
+        <li>Reviewing selected variants using IGV and clinical resources.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>8. Project Repository</h2>
+    <p>
+        Explore my bioinformatics learning and project work on GitHub.
+        The link below opens my GitHub profile; an individual repository
+        link for this project can be added after it is verified.
+    </p>
+
+    <a class="button"
+       href="https://github.com/nirjala-bioinformatics"
+       target="_blank" rel="noopener">
+       Visit GitHub Profile
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <p>©  Nirjala Kumari | Bioinformatics Portfolio</p>
+</footer>
+
+</body>
+</html>
