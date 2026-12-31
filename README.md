@@ -6,10 +6,13 @@ This website showcases my bioinformatics projects, computational biology skills,
 
 ## Areas of Interest
 - NGS Data Analysis
+- Whole Exome Sequencing (WES)
+- Targeted Gene Panel Analysis
 - Clinical Bioinformatics
 - RNA-seq Data Analysis
-- Variant Analysis
+- Genomic Variant Analysis
 - Molecular Docking
+- Computational Biology
 
 ## Projects
 Explore my computational biology and bioinformatics projects through this portfolio.
@@ -22,6 +25,4 @@ The original content, project descriptions, website design, and materials presen
 
 Please obtain permission before reproducing or redistributing original materials.
 
-The original content, project descriptions, website design, and materials presented here are my work unless otherwise credited.
 
-Please provide appropriate attribution and obtain permission before reproducing or redistributing original materials.
