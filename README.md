@@ -5,12 +5,11 @@ Welcome to my personal Bioinformatics Portfolio.
 This website showcases my bioinformatics projects, computational biology skills, genomic data analysis work, and learning resources.
 
 ## Areas of Interest
-- NGS Bioinformatics
-- Whole Exome Sequencing (WES)
+- NGS Data Analysis
+- Clinical Bioinformatics
 - RNA-seq Data Analysis
 - Variant Analysis
 - Molecular Docking
-- Bioinformatics Tools and Databases
 
 ## Projects
 Explore my computational biology and bioinformatics projects through this portfolio.
